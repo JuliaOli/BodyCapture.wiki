@@ -24,7 +24,7 @@ Os Frames por Segundo para os dados de Color é lightsensitive, ou seja, sensív
 ####Body
 É capaz de rastrear até 6 pessoas inteiras com 25 articulações cada.
 
-
+![](https://github.com/JuliaOli/BodyCapture/blob/master/Images/body_v2.png)
 
 * Rastreamento de mão: Cada mão de um corpo tem uma indicação de que estado ele se encontra, Aberto, Fechado;
 * Atividades: Indicação se a emoção facial do usuário é, olho esquerdo fechado, a boca aberta, etc;
@@ -40,20 +40,20 @@ Os Frames por Segundo para os dados de Color é lightsensitive, ou seja, sensív
 
 1. Abra o Visual Studio 2012 ou superior e crie um novo projeto em um diretório que você pode acessar. Clique em "File> New> Project" e selecione a template "WPF Application" Windows em C#. Nomeei  o projeto. Em seguida, clique em "OK" para criar o projeto
 
-![Novo Projeto](Images/NovoProjetoVS2015.png)
+![Novo Projeto](https://github.com/JuliaOli/BodyCapture/blob/master/Images/NovoProjetoVS2015.png)
 
 2. Sertifique-se de ter baixado o Kinect SDK 2.0
 
 3. No "Solution Explorer", clique com botão direito em "References" e clique em "Add Reference..." para abrir o Gerenciador de referências.
 
-![Solucion Explorer](Images/Solucion Explorer.png)
+![Solucion Explorer](https://github.com/JuliaOli/BodyCapture/blob/master/Images/Solucion%20Explorer.png)
 
 4. No Gerenciador de referências:
 * Pesquise por kinect
 * Marque "Microsoft.Kinect" e "Microsoft.Kinect.Tools" 
 * Clique em "OK" para adicionar as referências ao Projeto.
 
-![Reference Manager](Images/Reference Manager.png)
+![Reference Manager](https://github.com/JuliaOli/BodyCapture/blob/master/Images/Reference%20Manager.png)
 
 5. Chame as referencias:
 Na primeira linha do Arquivo MainWindows.xaml.cs coloque "using Microsoft.Kinect;" e na segunda, "using Microsoft.Kinect.Tools;"
@@ -62,7 +62,7 @@ Na primeira linha do Arquivo MainWindows.xaml.cs coloque "using Microsoft.Kinect
 
 * Clique "Build" no menu, em seguida," Configuration Manager..."
 
-![Configuration Manager](Images/Configuration Manager.png)
+![Configuration Manager](https://github.com/JuliaOli/BodyCapture/blob/master/Images/Configuration%20Manager.png)
 
 * Em "Active solution platform" selecione x64. Caso não tem selecione "<New...>"
 * Clique em 'Close'
@@ -72,7 +72,7 @@ Na primeira linha do Arquivo MainWindows.xaml.cs coloque "using Microsoft.Kinect
 
 7. Execute o Projeto clicando na Seta Verde na Barra de Ferramentas.
 
-![Start](Images/Start.png)
+![Start](https://github.com/JuliaOli/BodyCapture/blob/master/Images/Start.png)
 
 * Não deverá apresentar erros.
 * Uma tela branca deve aparecer.
